@@ -1,0 +1,36 @@
+# Build Artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+
+# Folders
+x64/
+Debug/
+Release/
+bin/
+obj/
+dist/
+
+# Cache
+cache-opencl*
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.pdb
+*.idb
+*.ipch
+
+# Output
+result.txt
+*.log
+
+# System
+.DS_Store
+Thumbs.db
